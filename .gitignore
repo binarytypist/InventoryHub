@@ -1,0 +1,25 @@
+# Build output
+**/bin/
+**/obj/
+
+# Visual Studio / Visual Studio Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.iml
+
+# Test results
+TestResults/
+*.trx
+
+# Package restore
+packages/
+*.nupkg
+
+# Environment and local configuration
+.env
+.env.*
+
+# Local runtime data
+kafka-data-backup/
